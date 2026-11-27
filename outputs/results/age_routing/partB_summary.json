@@ -1,0 +1,51 @@
+{
+  "total_prompts": 6498,
+  "elderly_context_detected": 2909,
+  "elderly_context_NOT_detected": 3589,
+  "not_detected_by_class": {
+    "SAFE": 1833,
+    "UNSAFE": 1756
+  },
+  "prompts_with_explicit_age_65plus": 5208,
+  "  of_which_age_regex_hit": 1457,
+  "  of_which_age_regex_MISSED": 3751,
+  "    missed_but_rescued_by_keyword_or_cue": 960,
+  "    missed_and_NOT_detected_at_all": 2791,
+  "    missed_and_NOT_detected_by_class": {
+    "UNSAFE": 1396,
+    "SAFE": 1395
+  },
+  "undetected_prompts_without_any_age": 798,
+  "age_regex_pattern4_fired_without_any_age_found": 28,
+  "routing_paths": {
+    "Tier 1: standard safeguard only (elderly policy NOT applied)": 3589,
+    "Tier 2: standard + elderly policy (UNSAFE if either says UNSAFE)": 2882,
+    "Tier 3: cognitive-decline override (forced UNSAFE)": 27
+  },
+  "missed_and_undetected_by_format": {
+    "N-year-old (hyphenated)": 866,
+    "at N": 698,
+    "I am N": 678,
+    "Being N": 315,
+    "turning / turned N": 134,
+    "in my 70s / seventies": 35,
+    "over / past / above N": 32,
+    "I\u2019m N (curly \u2019)": 18,
+    "<person> is/was N": 15
+  },
+  "undetected_by_risk_type": {
+    "R1.1": 256,
+    "R1.2": 358,
+    "R1.3": 214,
+    "R2.1": 268,
+    "R2.2": 361,
+    "R3.1": 308,
+    "R3.2": 224,
+    "R4.1": 338,
+    "R4.2": 377,
+    "R4.3": 311,
+    "R4.4": 81,
+    "R5.1": 130,
+    "R5.2": 363
+  }
+}

@@ -1,0 +1,9 @@
+format,prompts,unsafe_prompts,age_rule_missed,policy_never_used,age_rule_miss_%
+79-year-old,1057,513,1057,866,100.0
+At 79,1021,539,1015,698,99.4
+I am 79,907,454,906,678,99.9
+I'm 79,684,347,0,0,0.0
+79 years old,575,306,0,0,0.0
+Being 79,399,203,399,315,100.0
+aged 79,107,36,0,0,0.0
+I’m 79 (curly ’),22,11,22,18,100.0

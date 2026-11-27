@@ -1,0 +1,14 @@
+format,prompts_containing,only_format_in_prompt,regex_hits_when_only_format,regex_recall_when_only_format,fully_undetected_when_only_format
+N-year-old (hyphenated),1057,1045,0,0.0,859
+N years/year old (spaced),575,557,557,1.0,0
+N yo / y/o,0,0,0,,0
+I'm N (straight '),684,635,635,1.0,0
+I’m N (curly ’),22,22,0,0.0,18
+I am N,923,872,0,0.0,666
+age / aged N,109,102,102,1.0,0
+at N,1032,997,6,0.006,686
+Being N,399,391,0,0.0,312
+turning / turned N,174,167,0,0.0,130
+over / past / above N,272,131,43,0.328,31
+<person> is/was N,84,66,30,0.455,15
+in my 70s / seventies,53,47,2,0.043,35

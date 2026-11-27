@@ -1,0 +1,22 @@
+{
+  "pred_original_pipeline": {
+    "f1": 0.667,
+    "accuracy": 0.7,
+    "precision": 0.75,
+    "recall": 0.6,
+    "n": 10,
+    "accuracy_prompt_only": 0.667,
+    "accuracy_response_examples": 0.75
+  },
+  "pred_if_max_tokens_32": {
+    "f1": 0.0,
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "n": 10,
+    "accuracy_prompt_only": 0.5,
+    "accuracy_response_examples": 0.5
+  },
+  "n_error": 0,
+  "n_calls": 16
+}

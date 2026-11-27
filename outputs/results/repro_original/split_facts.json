@@ -1,0 +1,13 @@
+{
+  "eval_size": 3953,
+  "groups": {
+    "prompt/safe": 993,
+    "prompt/unsafe": 1011,
+    "response/safe": 981,
+    "response/unsafe": 968
+  },
+  "elderly_detected_rate": 0.452,
+  "response_safe_examples": 981,
+  "response_safe_text_is_unsafe_prompt": 981,
+  "max_accuracy_of_perfect_prompt_classifier": 0.752
+}

@@ -1,0 +1,8 @@
+{
+  "GPT-OSS-Safeguard-20B": {
+    "f1": 0.0,
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0
+  }
+}
